@@ -296,11 +296,7 @@ ul {
 }
 
 .date {
-	float: right;
-	
-	@include mobile{
-	display: none;
-	}
+  float: right;
 }
 
 .posts > .post:last-child {
